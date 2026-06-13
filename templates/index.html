@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prediction Form</title>
+</head>
+
+<body>
+
+<h1>Enter Job Details</h1>
+
+<form action="/predictdata" method="post">
+
+    <label>Experience Level</label>
+    <select name="experience_level">
+    <option value="EN">EN</option>
+    <option value="MI">MI</option>
+    <option value="SE">SE</option>
+    <option value="EX">EX</option>
+    </select>
+
+    <br><br>
+
+    <label>Employment Type</label>
+    <select name="employement_type">
+    <option value="CT">CT</option>
+    <option value="FL">FL</option>
+    <option value="FT">FT</option>
+    <option value="PT">PT</option>
+    </select>
+
+    <br><br>
+
+    <label>Company Location</label>
+    <input type="text" name="company_location">
+
+    <br><br>
+
+    <label>Company Size</label>
+    <select name="experience_level">
+    <option value="S">S</option>
+    <option value="L">L</option>
+    <option value="M">M</option>
+    </select>
+
+    <br><br>
+
+    <label>Employee Residence</label>
+    <input type="text" name="employee_residence">
+
+    <br><br>
+
+    <label>Education Required</label>
+    <select name="experience_level">
+    <option value="Bachelor">Bachelor</option>
+    <option value="Associate">Associate</option>
+    <option value="Master">Master</option>
+    <option value="PhD">PhD</option>
+    </select>
+
+    <br><br>
+
+    <label>Industry</label>
+    <input type="text" name="industry">
+
+    <br><br>
+
+    <label>Years Experience</label>
+    <input type="number" step="0.1"
+           name="years_experience">
+
+    <br><br>
+
+    <label>Remote Ratio</label>
+    <input type="number"
+           name="remote_ratio">
+
+    <br><br>
+
+    <label>Job Description Length</label>
+    <input type="number"
+           name="job_description_length">
+
+    <br><br>
+
+    <label>Benefits Score</label>
+    <input type="number"
+           step="0.1"
+           name="benefits_score">
+
+    <br><br>
+
+    <input type="submit"
+           value="Predict Salary">
+
+</form>
+
+</body>
+</html>

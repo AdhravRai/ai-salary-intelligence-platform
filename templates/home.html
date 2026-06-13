@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Salary Prediction</title>
+</head>
+
+<body>
+
+    <h1>AI Job Salary Prediction</h1>
+
+    <a href="/predictdata">
+        Predict Salary
+    </a>
+
+    <br><br>
+
+    {% if results %}
+
+    <h2>
+        Predicted Salary:
+        {{ results }} USD
+    </h2>
+
+    {% endif %}
+
+</body>
+</html>
