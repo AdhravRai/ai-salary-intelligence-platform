@@ -216,3 +216,31 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project Artifacts
+artifacts/
+mlruns/
+
+# Dataset files
+data/raw/
+data/processed/
+
+# Model files
+*.pkl
+
+# Logs
+logs/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# UV cache
+.uv/
+
+# Streamlit secrets
+.streamlit/secrets.toml
